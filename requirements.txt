@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-openai
+langchain-community
+openai
+youtube-transcript-api
+python-dotenv
+pytest
+pytest-mock
